@@ -1,0 +1,47 @@
+# --- Dependencies ---
+node_modules
+
+# --- Build output ---
+dist
+dist-standalone
+dist-ssr
+
+# --- Local runtime data (shop data, backups, generated PDFs) ---
+data
+
+# --- Environment ---
+.env
+.env.local
+.env.*.local
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Android (native) build artifacts ---
+android/.gradle
+android/**/build
+android/local.properties
+android/.idea
+android/captures
+android/.externalNativeBuild
+android/.cxx
+
+# --- SECURITY: signing keystore + passwords — NEVER commit ---
+android/*.keystore
+android/keystore.properties
+
+# --- Editor ---
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

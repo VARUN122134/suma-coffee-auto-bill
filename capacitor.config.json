@@ -1,0 +1,9 @@
+{
+  "appId": "com.sumacoffee.autobill",
+  "appName": "Suma Coffee",
+  "webDir": "dist-standalone",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
